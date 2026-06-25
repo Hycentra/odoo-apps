@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_amc_account_user,amc.account.user,model_appointment_calendar_account,base.group_user,1,1,1,1
+access_amc_external_cal_user,amc.external.cal.user,model_appointment_external_calendar,base.group_user,1,1,1,1

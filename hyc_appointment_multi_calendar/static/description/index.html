@@ -1,0 +1,87 @@
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span12" style="text-align:center;">
+      <img src="banner.png" style="max-width:100%;height:auto;" alt="Multi-Calendar Availability for Odoo Appointments"/>
+    </div>
+  </div>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span12">
+      <h2 class="oe_slogan" style="color:#003264;">Appointments that respect ALL your calendars</h2>
+      <h3 class="oe_slogan" style="color:#0064C8;">Not just your primary Google calendar.</h3>
+      <p class="oe_mt32" style="font-size:16px;line-height:1.6;">
+        Odoo's Appointment app only checks a staff user's <b>primary</b> Google calendar when it
+        offers booking slots. If you keep meetings on other calendars (a second Google account, a
+        shared client calendar, a subscribed Outlook feed), you get double-booked. This module lets
+        each appointment type pick the extra calendars whose busy times should block its slots,
+        using read-only Google Free/Busy. No events are copied, nothing is synced two-way, and it
+        survives Odoo upgrades.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="oe_container oe_dark">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span12"><h2 class="oe_slogan" style="color:#003264;">Why it's different</h2></div>
+    <div class="oe_span6">
+      <h3 style="color:#0064C8;">Per appointment type</h3>
+      <p>One appointment can respect calendars A, B and C while another respects X, Y and Z. The
+      calendar list lives on the appointment type, not buried on the user.</p>
+    </div>
+    <div class="oe_span6">
+      <h3 style="color:#0064C8;">Read-only and live</h3>
+      <p>Availability is checked live via Google Free/Busy at booking time. It honors "free / show
+      as available" events and is never stale. Nothing is written to your calendars.</p>
+    </div>
+    <div class="oe_span6">
+      <h3 style="color:#0064C8;">Pick from a list</h3>
+      <p>Click <b>Refresh calendars from Google</b> to pull every calendar you can see, then simply
+      toggle which ones should block this appointment.</p>
+    </div>
+    <div class="oe_span6">
+      <h3 style="color:#0064C8;">Safe by design</h3>
+      <p>If Google can't be reached, it fails open so bookings keep working, and flags the account so
+      you can fix it. A system setting can switch to fail-closed if you prefer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span12" style="text-align:center;">
+      <h2 class="oe_slogan" style="color:#003264;">Pick which calendars block each appointment</h2>
+      <img src="screenshot_availability_calendars.png" style="max-width:100%;height:auto;border:1px solid #e6e8eb;border-radius:8px;" alt="Availability Calendars configuration tab"/>
+    </div>
+  </div>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span12"><h2 class="oe_slogan" style="color:#003264;">How it works</h2></div>
+    <div class="oe_span4">
+      <h3 style="color:#F0AB00;">1. Connect Google</h3>
+      <p>Use Odoo's standard "Connect Google" on the appointment type (it reuses the existing
+      Google Calendar OAuth, no new credentials).</p>
+    </div>
+    <div class="oe_span4">
+      <h3 style="color:#F0AB00;">2. Refresh calendars</h3>
+      <p>Open the new <b>Availability Calendars</b> tab and pull your calendar list from Google.</p>
+    </div>
+    <div class="oe_span4">
+      <h3 style="color:#F0AB00;">3. Toggle which block</h3>
+      <p>Switch on the calendars that should remove conflicting slots. Done.</p>
+    </div>
+  </div>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span12" style="text-align:center;color:#7a869a;">
+      <p>Requires Odoo 19 with the Appointment and Google Calendar apps. Google provider in this
+      release. By Hycentra, Strategy Before Software.</p>
+    </div>
+  </div>
+</section>

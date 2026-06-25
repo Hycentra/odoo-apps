@@ -1,0 +1,28 @@
+<odoo>
+    <record id="appointment_type_view_form_amc" model="ir.ui.view">
+        <field name="name">appointment.type.form.amc</field>
+        <field name="model">appointment.type</field>
+        <field name="inherit_id" ref="appointment.appointment_type_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook/page[@name='slots']" position="after">
+                <page string="Availability Calendars" name="amc_calendars">
+                    <div class="text-muted mb-2">
+                        Slots are blocked when any active calendar below is busy
+                        (read-only Google Free/Busy, in addition to staff availability).
+                    </div>
+                    <button name="amc_action_refresh_calendars" type="object"
+                            string="Refresh calendars from Google"
+                            class="btn-primary mb-3" icon="fa-refresh"/>
+                    <field name="amc_external_calendar_ids">
+                        <list editable="bottom" decoration-muted="not enabled">
+                            <field name="account_id"/>
+                            <field name="calendar_name"/>
+                            <field name="calendar_id"/>
+                            <field name="enabled" widget="boolean_toggle"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

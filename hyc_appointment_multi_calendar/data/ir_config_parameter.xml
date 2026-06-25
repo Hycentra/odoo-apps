@@ -1,0 +1,10 @@
+<odoo noupdate="1">
+    <record id="amc_cache_ttl" model="ir.config_parameter">
+        <field name="key">hyc_appointment_multi_calendar.cache_ttl</field>
+        <field name="value">180</field>
+    </record>
+    <record id="amc_fail_closed" model="ir.config_parameter">
+        <field name="key">hyc_appointment_multi_calendar.fail_closed</field>
+        <field name="value">False</field>
+    </record>
+</odoo>
